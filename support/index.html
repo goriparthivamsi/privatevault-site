@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Private Vault</title>
+  <meta name="description" content="Help with Private Vault: master password, purchases, encrypted backups and moving to a new iPhone.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../">Private <span>Vault</span></a>
+    <nav>
+      <a href="./" aria-current="page">Support</a>
+      <a href="../privacy/">Privacy Policy</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Support</h1>
+    <p class="lede">Private Vault is an offline, encrypted vault for iPhone. It stores passwords, secure notes, scanned documents and IDs on your device only. There is no account and nothing is sent to a server.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>I forgot my master password. Can you reset it?</summary>
+        <p>No, and nobody else can either. Your master password is never stored, and it is the only way to decrypt your vault. That is what keeps your data private.</p>
+        <p>If you can't remember it, tap <strong>Erase Vault &amp; Start Over</strong> on the unlock screen and create a new master password. Your old items can't be recovered. If you have an encrypted backup, you can import it, but you'll need the master password you used when you exported it.</p>
+      </details>
+
+      <details>
+        <summary>How do I restore my purchase on a new or reset iPhone?</summary>
+        <p>Make sure you're signed in to the App Store with the same Apple ID you used to buy Pro, then go to <strong>Settings → Restore Purchases</strong> in Private Vault (also available on the upgrade screen). Pro unlocks right away.</p>
+        <p>Purchases are handled by Apple, so we can't see or move them. To manage or cancel a subscription, open the iOS <strong>Settings</strong> app → your name → <strong>Subscriptions</strong>.</p>
+      </details>
+
+      <details>
+        <summary>How do I back up my vault?</summary>
+        <ol>
+          <li>Go to <strong>Settings → Export Encrypted Backup</strong> and enter your master password.</li>
+          <li>Save the <code>.pvault</code> file to Files, AirDrop it to another device, or keep it wherever you like.</li>
+        </ol>
+        <p>The backup is encrypted with your master password, so only someone who knows it can open the file. Encrypted export and import are part of Private Vault Pro.</p>
+      </details>
+
+      <details>
+        <summary>How do I move my vault to a new iPhone?</summary>
+        <ol>
+          <li>On your old iPhone, export an encrypted backup (see above) and send it to the new iPhone with AirDrop or Files.</li>
+          <li>Install Private Vault on the new iPhone and create a master password.</li>
+          <li>Go to <strong>Settings → Import Backup</strong>, choose the <code>.pvault</code> file, and enter the master password you used when you exported it.</li>
+          <li>Choose <strong>Merge with this vault</strong> to combine it with what's already there (the newest edit of each item wins), or <strong>Replace this vault</strong> to use only the backup.</li>
+        </ol>
+        <p>iCloud Backup and Apple's iPhone-to-iPhone transfer also carry your already-encrypted vault. After that, unlock with your master password and turn Face ID back on in Settings.</p>
+      </details>
+
+      <details>
+        <summary>Face ID stopped unlocking my vault.</summary>
+        <p>For your security, the Face ID key is cleared when your Face ID or Touch ID enrollment changes, or when you move to a new device. Unlock with your master password, then turn Face ID back on in Settings.</p>
+      </details>
+
+      <details>
+        <summary>Does Private Vault sync with iCloud or other devices?</summary>
+        <p>No. Private Vault never connects to the internet and has no sync. Your vault lives on one iPhone. Use encrypted backups to move or keep a copy of it.</p>
+      </details>
+
+      <details>
+        <summary>What's included for free, and what does Pro add?</summary>
+        <p>The free version stores up to 15 items with every core feature. Pro adds unlimited items, document scanning, on-device text recognition (OCR) and encrypted backup export/import. Pro is available weekly, yearly, or as a one-time Lifetime unlock.</p>
+      </details>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Still need help, or found a bug? <a href="https://github.com/goriparthivamsi/privatevault-site/issues">Open an issue on GitHub</a>.</p>
+    <p class="muted">Issues are public. Please never include your master password, vault contents or backup files.</p>
+  </main>
+  <footer>
+    <a href="../">Private Vault</a> · <a href="../privacy/">Privacy Policy</a>
+  </footer>
+</body>
+</html>

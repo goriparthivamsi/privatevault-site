@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Private Vault</title>
+  <meta name="description" content="Private Vault collects no data. Everything you store stays encrypted on your iPhone.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../">Private <span>Vault</span></a>
+    <nav>
+      <a href="../support/">Support</a>
+      <a href="./" aria-current="page">Privacy Policy</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Effective: December 7, 2026</p>
+
+    <div class="callout">
+      <strong>The short version: Private Vault collects no data. None.</strong> Everything you store stays encrypted on your iPhone, and the app never connects to the internet.
+    </div>
+
+    <h2>What we collect</h2>
+    <p>Nothing. Private Vault has no user accounts, no servers, no analytics, no advertising, no crash reporting and no third-party SDKs. We (the developer) have no way to see, access, or recover anything you store.</p>
+
+    <h2>Where your data lives</h2>
+    <p>Only on your device. Every item, folder and attachment is encrypted with AES-256-GCM using a random vault key. That key is protected by a key derived from your master password (PBKDF2-HMAC-SHA256, 600,000 iterations). Your master password is never stored.</p>
+    <p>If you turn on Face ID or Touch ID, a copy of the vault key is kept in the iOS Keychain, released only by the Secure Enclave after a successful biometric match. It is never included in backups and never leaves the device. Biometric data itself is handled entirely by iOS; the app never sees it.</p>
+
+    <h2>Backups you create</h2>
+    <p>When you choose <strong>Export Encrypted Backup</strong>, the app creates a file encrypted with your master password. You decide where that file goes (Files, AirDrop, etc.). We never receive it.</p>
+
+    <h2>Apple services</h2>
+    <ul>
+      <li><strong>iCloud Backup / device transfer:</strong> If you use these iOS features, they include the app's already-encrypted data. This is governed by Apple's privacy policy.</li>
+      <li><strong>Purchases:</strong> Processed by Apple through the App Store. We receive no personal or payment information.</li>
+    </ul>
+
+    <h2>Camera and photos</h2>
+    <p>The camera is used only when you choose to scan a document. Text recognition (OCR) runs entirely on your device. Photos and PDFs you import are encrypted and stored only inside your vault.</p>
+
+    <h2>Children</h2>
+    <p>Private Vault does not knowingly collect information from anyone, including children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy ever changes, the updated version will be published in the app and on the App Store listing.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? <a href="https://github.com/goriparthivamsi/privatevault-site/issues">Open an issue on GitHub</a>. Issues are public, so please never include passwords or other vault contents.</p>
+  </main>
+  <footer>
+    <a href="../">Private Vault</a> · <a href="../support/">Support</a>
+  </footer>
+</body>
+</html>
